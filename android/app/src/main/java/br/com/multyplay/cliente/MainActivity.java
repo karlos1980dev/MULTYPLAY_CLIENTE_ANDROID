@@ -1,5 +1,16 @@
 package br.com.multyplay.cliente;
 
+import android.graphics.Color;
+import android.os.Bundle;
+import androidx.core.view.WindowCompat;
 import com.getcapacitor.BridgeActivity;
 
-public class MainActivity extends BridgeActivity {}
+public class MainActivity extends BridgeActivity {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), true);
+        getWindow().setStatusBarColor(Color.BLACK);
+        super.onCreate(savedInstanceState);
+    }
+}
