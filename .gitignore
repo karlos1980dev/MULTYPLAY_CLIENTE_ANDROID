@@ -1,0 +1,18 @@
+node_modules/
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+.DS_Store
+
+# Credenciais e arquivos privados
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*.pem
+*.p12
+google-services.json
+*service-account*.json

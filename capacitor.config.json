@@ -1,0 +1,9 @@
+{
+  "appId": "br.com.multyplay.cliente",
+  "appName": "MULTYPLAY",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
