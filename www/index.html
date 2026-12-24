@@ -284,7 +284,7 @@ html, body {
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    padding-top: 100px;
+    padding-top: 0;
     color: #000;
     background: #f1f1f1;
     transition: background-color 0.8s ease;
@@ -317,9 +317,9 @@ body.cor5 {
 
 .topo-fixo {
 
-    position: fixed;
+    position: sticky;
 
-    top: 16px;
+    top: 0;
     left: 0;
 
     width: 100%;
@@ -342,7 +342,7 @@ body.cor5 {
         0 2px 8px rgba(0,0,0,.35);
 
 
-    min-height: 60px;
+    min-height: 76px;
 }
 
 
@@ -519,7 +519,7 @@ body.cor5 {
 
     position: fixed;
 
-    top: 78px;
+    top: 84px;
 
     left: -5px;
 
@@ -3037,8 +3037,8 @@ margin-bottom: 50px;
      TOPO
 ===================================================== -->
 
- </body> </html> `; 
-<div class="topo-fixo">    
+
+<div class="topo-fixo">
     <div
         class="hamburger"
         id="hamburger"
@@ -3705,8 +3705,6 @@ window.diagMultyplay = function(msg) {
         }[c])) + "</div>";
 };
 </script>
-</body>
-
 
 <script type="module">
 
